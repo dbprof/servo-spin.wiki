@@ -20,4 +20,4 @@ Cервопривод управляется импульсами перемен
 9. Указывая в скетче значение <90 получаем вращение против часовой стрелки
 
 Видео по сборке: 
-[![Видео](https://github.com/dbprof/attiny-blink-test/blob/main/video.jpg)](https://youtu.be/ETVMpn3cZwM)
+[![Видео](https://github.com/dbprof/servo-spin/blob/main/video.jpg)](https://youtu.be/ETVMpn3cZwM)
